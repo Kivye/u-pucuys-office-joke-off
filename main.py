@@ -14,7 +14,7 @@ JOKE = (
     "I filed 3 expense reports for my boss Dave, and finance approved "
     "them so fast they reimbursed my headset as a dependent."
 )
-# Counted by hand with code: 120 characters, one sentence, no newline.
+# Counted with code, not by eye: 120 characters, one sentence, no newline.
 
 
 def check_line(text):
